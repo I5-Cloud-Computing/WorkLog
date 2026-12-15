@@ -1,0 +1,48 @@
+
+{
+    "date": "2026-12-15",
+    "employees": [
+        {
+            "employee_id": "EMP001",
+            "active": true,
+            "scheduled_to_work": true,
+            "required_minutes": 480,
+            "time_entries_minutes": [120, 270]
+        },
+        {
+            "employee_id": "EMP002",
+            "active": true,
+            "scheduled_to_work": true,
+            "required_minutes": 480,
+            "time_entries_minutes": [240, 240]
+        },
+        {
+            "employee_id": "EMP003",
+            "active": true,
+            "scheduled_to_work": true,
+            "required_minutes": 480,
+            "time_entries_minutes": [300, 240]
+        },
+        {
+            "employee_id": "EMP004",
+            "active": true,
+            "scheduled_to_work": true,
+            "required_minutes": 480,
+            "time_entries_minutes": []
+        },
+        {
+            "employee_id": "EMP005",
+            "active": true,
+            "scheduled_to_work": false,
+            "required_minutes": 480,
+            "time_entries_minutes": []
+        },
+        {
+            "employee_id": "EMP006",
+            "active": false,
+            "scheduled_to_work": true,
+            "required_minutes": 480,
+            "time_entries_minutes": []
+        }
+    ]
+}

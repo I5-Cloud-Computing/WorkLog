@@ -1,0 +1,52 @@
+
+{
+    "date": "2026-12-15",
+    "checked": 4,
+    "incomplete": 2,
+    "results": [
+        {
+            "employee_id": "EMP001",
+            "date": "2026-12-15",
+            "worked_minutes": 390,
+            "required_minutes": 480,
+            "remaining_minutes": 90,
+            "status": "INCOMPLETE"
+        },
+        {
+            "employee_id": "EMP002",
+            "date": "2026-12-15",
+            "worked_minutes": 480,
+            "required_minutes": 480,
+            "remaining_minutes": 0,
+            "status": "COMPLIANT"
+        },
+        {
+            "employee_id": "EMP003",
+            "date": "2026-12-15",
+            "worked_minutes": 540,
+            "required_minutes": 480,
+            "remaining_minutes": 0,
+            "status": "COMPLIANT"
+        },
+        {
+            "employee_id": "EMP004",
+            "date": "2026-12-15",
+            "worked_minutes": 0,
+            "required_minutes": 480,
+            "remaining_minutes": 480,
+            "status": "INCOMPLETE"
+        }
+    ],
+    "notifications": [
+        {
+            "notification_id": "daily:2026-12-15:EMP001",
+            "employee_id": "EMP001",
+            "message": "You need 90 more minutes to meet today's target."
+        },
+        {
+            "notification_id": "daily:2026-12-15:EMP004",
+            "employee_id": "EMP004",
+            "message": "You need 480 more minutes to meet today's target."
+        }
+    ]
+}
