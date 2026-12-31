@@ -1,0 +1,45 @@
+import { Module } from '@nestjs/common';
+import { ConfigModule, ConfigService } from '@nestjs/config';
+import { TypeOrmModule } from '@nestjs/typeorm';
+
+import { AppController } from './app.controller.js';
+import { AppService } from './app.service.js';
+import { HealthModule } from './modules/health/health.module.js';
+
+@Module({
+  imports: [
+    ConfigModule.forRoot({
+      isGlobal: true,
+    }),
+
+    TypeOrmModule.forRootAsync({
+      inject: [ConfigService],
+
+      useFactory: (config: ConfigService) => ({
+        type: 'postgres',
+
+        host: config.getOrThrow<string>('DB_HOST'),
+
+        port: Number(config.getOrThrow('DB_PORT')),
+
+        username: config.getOrThrow<string>('DB_USERNAME'),
+
+        password: config.getOrThrow<string>('DB_PASSWORD'),
+
+        database: config.getOrThrow<string>('DB_DATABASE'),
+
+        autoLoadEntities: true,
+
+        synchronize: false,
+
+        logging: config.get('NODE_ENV') === 'development',
+      }),
+    }),
+
+    HealthModule,
+  ],
+
+  controllers: [AppController],
+  providers: [AppService],
+})
+export class AppModule {}
